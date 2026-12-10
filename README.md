@@ -8,7 +8,7 @@ Unofficial. Not affiliated with Anthropic or the OpenCode team.
 
 | Layer | Package | Status |
 |---|---|---|
-| Ralph loop | `opencode-compat-ralph` | In development |
+| Ralph loop | [`opencode-compat-ralph`](https://github.com/xqh-jason/opencode-compat-ralph) | Available |
 | Hooks bridge | `opencode-compat-hooks` | Planned |
 | Skills | `opencode-compat-skills` | Planned |
 | Commands | `opencode-compat-commands` | Planned |
@@ -27,4 +27,7 @@ Unofficial. Not affiliated with Anthropic or the OpenCode team.
 
 ## Status
 
-Private during development. Public at M3.
+`opencode-compat-ralph` is available from source: clone <https://github.com/xqh-jason/opencode-compat-ralph>,
+copy `src/plugin.ts` into `.opencode/plugins/ralph.ts`, and copy `src/lib/` beside it as `lib/`
+(the loader reads top-level files only). No npm package is published yet.
+See its README for the measured host contract and install limits. The remaining layers are planned.
